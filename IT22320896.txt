@@ -1,0 +1,10 @@
+1. What happens when the number of hidden nodes increase?
+
+As the number of hidden nodes increases, the training accuracy generally improves. For very small numbers of hidden nodes, the model underfits (low accuracy). With a sufficiently large number of hidden nodes, the model can perfectly fit the training data.
+
+
+2. Can you explain the pattern of the accuracy when the hidden nodes increase?
+
+At low hidden node counts, the network has low capacity, so it can’t capture the complexity of the data → low accuracy.
+As hidden nodes increase, capacity increases, allowing the network to represent more complex decision boundaries → accuracy rises.
+After a certain point, adding more hidden nodes doesn’t significantly improve accuracy
